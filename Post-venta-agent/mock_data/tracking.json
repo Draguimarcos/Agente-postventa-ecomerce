@@ -1,0 +1,37 @@
+{
+  "ORD-1001": {
+    "tracking_number": "TRK-ALPHA-001",
+    "carrier": "FedEx",
+    "status": "delivered",
+    "current_location": "Customer Address, Buenos Aires",
+    "estimated_delivery": "2026-02-25T18:00:00Z",
+    "events": [
+      {"timestamp": "2026-02-25T18:00:00Z", "status": "delivered", "location": "Buenos Aires"},
+      {"timestamp": "2026-02-25T08:00:00Z", "status": "out_for_delivery", "location": "Buenos Aires Hub"},
+      {"timestamp": "2026-02-24T20:00:00Z", "status": "in_transit", "location": "Córdoba Facility"}
+    ]
+  },
+  "ORD-1002": {
+    "tracking_number": "TRK-BETA-002",
+    "carrier": "DHL",
+    "status": "in_transit",
+    "current_location": "Rosario Distribution Center",
+    "estimated_delivery": "2026-03-05T20:00:00Z",
+    "events": [
+      {"timestamp": "2026-03-03T12:00:00Z", "status": "in_transit", "location": "Rosario"},
+      {"timestamp": "2026-03-02T09:00:00Z", "status": "in_transit", "location": "Mendoza Hub"},
+      {"timestamp": "2026-03-01T16:00:00Z", "status": "pending", "location": "Origin Warehouse"}
+    ]
+  },
+  "ORD-1003": {
+    "tracking_number": "TRK-GAMMA-003",
+    "carrier": "Andreani",
+    "status": "delivered",
+    "current_location": "Customer Address, Córdoba",
+    "estimated_delivery": "2026-02-15T18:00:00Z",
+    "events": [
+      {"timestamp": "2026-02-15T17:30:00Z", "status": "delivered", "location": "Córdoba"},
+      {"timestamp": "2026-02-15T09:00:00Z", "status": "out_for_delivery", "location": "Córdoba Hub"}
+    ]
+  }
+}

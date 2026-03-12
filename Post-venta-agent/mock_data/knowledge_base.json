@@ -1,0 +1,37 @@
+[
+  {
+    "id": "KB-001",
+    "category": "connectivity",
+    "title": "Device won't connect to Bluetooth",
+    "keywords": ["bluetooth", "connect", "pair", "pairing", "wireless", "not connecting"],
+    "solution": "1. Ensure device is in pairing mode (hold power button 5s until LED blinks). 2. Clear paired devices list on your phone. 3. Restart both devices. 4. If still failing, perform factory reset: hold power + volume down for 10s."
+  },
+  {
+    "id": "KB-002",
+    "category": "charging",
+    "title": "Device not charging",
+    "keywords": ["charge", "charging", "battery", "power", "cable", "not charging", "dead"],
+    "solution": "1. Try a different USB-C cable and power adapter. 2. Clean the charging port with compressed air. 3. Charge for 30 minutes before turning on. 4. If battery is completely depleted, it may take 10 minutes to show charging indicator."
+  },
+  {
+    "id": "KB-003",
+    "category": "audio",
+    "title": "Audio quality issues or no sound",
+    "keywords": ["sound", "audio", "noise", "static", "crackling", "no sound", "muffled", "volume"],
+    "solution": "1. Check volume levels on device and connected source. 2. Clean audio drivers with dry cloth. 3. Test with different audio source. 4. Update firmware via our app. 5. Reset audio settings to factory defaults."
+  },
+  {
+    "id": "KB-004",
+    "category": "webcam",
+    "title": "Webcam not detected by computer",
+    "keywords": ["webcam", "camera", "not detected", "driver", "USB", "video call", "zoom", "teams"],
+    "solution": "1. Try a different USB port (USB 3.0 preferred). 2. Uninstall and reinstall webcam drivers. 3. Check Device Manager for driver errors. 4. Test on another computer to isolate issue. 5. Ensure privacy shutter is open."
+  },
+  {
+    "id": "KB-005",
+    "category": "returns",
+    "title": "Return window and policy",
+    "keywords": ["return", "policy", "window", "how long", "days", "eligible"],
+    "solution": "Our return window is 30 days from delivery date. Items must be in original packaging and unused condition. Initiate return via your account portal or contact support. Refund processed within 3-5 business days of receiving the item."
+  }
+]
